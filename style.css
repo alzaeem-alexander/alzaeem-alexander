@@ -1027,3 +1027,10 @@ main,
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* Accessibility fallback: keep page content visible if JavaScript is unavailable. */
+.reveal {
+    opacity: 1;
+    transform: none;
+}
